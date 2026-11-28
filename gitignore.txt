@@ -1,0 +1,30 @@
+# Compilação
+Compilado/
+_build_tmp/
+build/
+dist/
+*.spec
+
+# Download interrompido do baixar_dependencias.py
+dependencias/*.parcial
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Arquivos gerados pelo programa
+backup_conferente_sia/
+*.bak
+*.conferente_tmp
+conferente_sia_*.csv
+
+# Editores e sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store

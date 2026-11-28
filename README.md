@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="img/logo.png" alt="Conferente SIA" width="420">
+  <a><img src="img/logo.png" alt="Conferente SIA" width="420"></a>
 </p>
 
 <h3 align="center">Conferência e ajuste do campo controle dos arquivos de produção do SIA/SUS</h3>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-1.00.0-0066af">
-  <img alt="Plataforma" src="https://img.shields.io/badge/Windows-8.1%20%7C%2010%20%7C%2011-0066af">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.8%2B-af4900">
-  <img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-GPL%20v3-af4900">
+  <a><img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-1.00.0-0066af"></a>
+  <a><img alt="Plataforma" src="https://img.shields.io/badge/Windows-8.1%20%7C%2010%20%7C%2011-0066af"></a>
+  <a><img alt="Python" src="https://img.shields.io/badge/Python-3.8%2B-af4900"></a>
+  <a><img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-GPL%20v3-af4900"></a>
 </p>
 
 <p align="center">

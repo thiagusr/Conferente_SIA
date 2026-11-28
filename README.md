@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="#-sobre">Sobre</a> •
+  <a href="#-telas-do-sistema">Telas</a> •
   <a href="#-download-e-uso-rápido">Download</a> •
   <a href="#-como-usar">Como usar</a> •
   <a href="#-como-o-campo-controle-é-calculado">Cálculos</a> •
@@ -44,6 +45,33 @@ O campo controle é um número de verificação gravado no cabeçalho de cada ar
 | ⚠️ **Aviso de isenção** | Antes de qualquer correção, exibe o aviso de isenção de responsabilidade, que precisa ser aceito. |
 | 📊 **Relatório** | Exporta o resultado da conferência em CSV (abre no Excel). |
 | 💼 **Sem instalação** | Executável único para Windows, que roda sem Python e sem permissão de administrador. |
+
+---
+
+## 📸 Telas do sistema
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <picture><img src="prints/print1.png" alt="Tela principal com o resultado da conferência"></picture>
+      <br><sub><b>1. Conferência:</b> cada arquivo com a sua situação. Verde = correto, vermelho = divergente.</sub>
+    </td>
+    <td align="center" width="50%">
+      <picture><img src="prints/print2.png" alt="Detalhes do cálculo do arquivo selecionado"></picture>
+      <br><sub><b>2. Detalhes:</b> ao clicar em um arquivo, o painel inferior mostra todas as somas do cálculo.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <picture><img src="prints/print4.png" alt="Aviso de isenção de responsabilidade antes da correção"></picture>
+      <br><sub><b>3. Aviso de isenção:</b> antes de corrigir, é preciso aceitar os termos e escolher se cria a cópia de segurança.</sub>
+    </td>
+    <td align="center" width="50%">
+      <picture><img src="prints/print5.png" alt="Arquivo corrigido e conferido novamente"></picture>
+      <br><sub><b>4. Corrigido:</b> o campo controle é gravado e o arquivo é conferido de novo.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -207,7 +235,7 @@ Nas versões 02.33 a 02.35 do gerador, o campo **reservado (filler)** de cada li
 | 5. Caracteres gravados | `ª§¸¶` |
 
 > [!NOTE]
-> Os arquivos são gravados em UTF-8, onde cada um desses caracteres ocupa 2 bytes. Por isso as linhas 15 e 16 têm 4 bytes a mais do que o leiaute indica. Se alguém abrir o arquivo num editor com a codificação errada e salvar, esses caracteres viram `����` e o controle de todas as linhas se perde. O Conferente SIA detecta e recalcula.
+> Os arquivos são gravados em UTF-8, onde cada um desses caracteres ocupa 2 bytes. Por isso as linhas 15 e 16 têm 4 bytes a mais do que o leiaute indica. Se alguém abrir o arquivo num editor com a codificação errada e salvar, esses caracteres viram `    ` e o controle de todas as linhas se perde. O Conferente SIA detecta e recalcula.
 
 ---
 
@@ -223,7 +251,7 @@ Nas versões 02.33 a 02.35 do gerador, o campo **reservado (filler)** de cada li
 - Antes de gravar, o programa lê o arquivo de novo para garantir que ele não mudou desde a análise.
 - Depois de gravar, confere o arquivo outra vez. Se o resultado não bater, avisa.
 - Com a **cópia de segurança** marcada, o original é copiado antes para a subpasta `backup_conferente_sia`, ao lado do arquivo, com data e hora no nome (por exemplo, `ARQUIVO.SET.20261128_101500.bak`).
-- O tamanho do arquivo não muda, com uma exceção: arquivos RAAS cujo campo reservado foi corrompido por um editor (`����`) ficam alguns bytes menores, porque os caracteres corrompidos ocupavam mais espaço.
+- O tamanho do arquivo não muda, com uma exceção: arquivos RAAS cujo campo reservado foi corrompido por um editor (`    `) ficam alguns bytes menores, porque os caracteres corrompidos ocupavam mais espaço.
 
 ---
 
@@ -381,6 +409,7 @@ Conferente_SIA/
 │   ├── logo_topo.png          Canto da janela principal
 │   ├── icone.ico              Ícone do programa (16 a 256 px)
 │   └── icone_64.png           Ícone da janela fora do Windows
+├── prints/                    Telas do sistema usadas neste README
 ├── DICIONARIO_FUNCOES.md      O que faz cada função e classe do código
 ├── README.md
 ├── LICENSE                    GNU GPL v3
@@ -408,7 +437,7 @@ Por ser um arquivo único, a cada abertura ele descompacta o Python e as bibliot
 <details>
 <summary><b>Um RAAS aparece como "Divergente" em todas as linhas. O que houve?</b></summary>
 
-Quase sempre o arquivo foi aberto e salvo num editor de texto com a codificação errada, e os caracteres do controle de linha viraram `����`. Use **Corrigir** para recalcular os controles de linha (o programa avisa que o tamanho do arquivo vai mudar).
+Quase sempre o arquivo foi aberto e salvo num editor de texto com a codificação errada, e os caracteres do controle de linha viraram `    `. Use **Corrigir** para recalcular os controles de linha (o programa avisa que o tamanho do arquivo vai mudar).
 </details>
 
 <details>

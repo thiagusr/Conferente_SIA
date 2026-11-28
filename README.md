@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/thiagusr/Conferente_SIA/releases"><img src="img/logo.png" alt="Conferente SIA" width="420"></a>
+  <picture><img src="img/logo.png" alt="Conferente SIA" width="420"></picture>
 </p>
 
 <h3 align="center">Conferência e ajuste do campo controle dos arquivos de produção do SIA/SUS</h3>

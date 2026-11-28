@@ -5,10 +5,10 @@
 <h3 align="center">Conferência e ajuste do campo controle dos arquivos de produção do SIA/SUS</h3>
 
 <p align="center">
-  <a href="https://github.com/thiagusr/Conferente_SIA/releases"><img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-1.00.0-0066af"></a>
-  <a href="#-requisitos-mínimos"><img alt="Plataforma" src="https://img.shields.io/badge/Windows-8.1%20%7C%2010%20%7C%2011-0066af"></a>
-  <a href="https://www.python.org/downloads/windows/"><img alt="Python" src="https://img.shields.io/badge/Python-3.8%2B-af4900"></a>
-  <a href="LICENSE"><img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-GPL%20v3-af4900"></a>
+  <picture><img alt="Plataforma" src="https://img.shields.io/badge/Windows-8.1%20%7C%2010%20%7C%2011-0066af"></picture>
+  <picture><img alt="Python" src="https://img.shields.io/badge/Python-3.8%2B-af4900"></picture>
+  <picture><img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-GPL%20v3-af4900"></picture>
+  <a href="https://github.com/thiagusr/Conferente_SIA/releases"><img alt="Static Badge" src="https://img.shields.io/badge/Baixar_programa_%E2%87%93-gold?style=for-the-badge"></a>
 </p>
 
 <p align="center">
